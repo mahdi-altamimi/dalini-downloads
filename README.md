@@ -1,9 +1,9 @@
-# تنزيل دليني على Android
+# تنزيل دليني على Android · البناء 15
 
 | النسخة | ملف التثبيت | المحتوى |
 | --- | --- | --- |
-| الأصلية | [تنزيل APK](https://github.com/mahdi-altamimi/dalini-downloads/releases/download/v1.0.0/Dalini-1.0.0-13.apk) | دليل العيادات المعتمدة. كان الدليل فارغاً عند النشر. |
-| التجريبية | [تنزيل APK](https://github.com/mahdi-altamimi/dalini-downloads/releases/download/v1.0.0-demo.13/Dalini-Demo-1.0.0-13.apk) | 12 طبيباً تجريبياً عند النشر. اختر التصفح كزائر ثم «كل ذي قار». |
+| الأصلية | [تنزيل APK](https://github.com/mahdi-altamimi/dalini-downloads/releases/download/v1.0.0-build.15/Dalini-1.0.0-15.apk) | دليل العيادات المعتمدة. تظهر العيادات المتاحة في منطقتك. |
+| التجريبية | [تنزيل APK](https://github.com/mahdi-altamimi/dalini-downloads/releases/download/v1.0.0-demo.15/Dalini-Demo-1.0.0-15.apk) | أطباء وعيادات تجريبية. اختر التصفح كزائر ثم «كل ذي قار». |
 
 يمكنك تثبيت النسختين معاً. افتح ملف APK على جهاز Android واتبع تعليمات التثبيت.
 
